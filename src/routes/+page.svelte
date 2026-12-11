@@ -1,16 +1,32 @@
 <script lang="ts">
 	import { books } from '$lib/data';
-	import type { Language } from '$lib/types';
+	import { LANG_LABEL, LANG_ORDER, LANG_TTS } from '$lib/langs';
+	import type { Language, Line } from '$lib/types';
 
 	let bookIndex = $state(0);
 	let lessonIndex = $state(0);
 	let currentIndex = $state(0);
-	let lang = $state<Language>('es');
+	// target — изучаемый язык, translated — показывать ли вместо него русский
+	let target = $state<Language>('es');
+	let translated = $state(false);
+	let lang = $derived<Language>(translated ? 'ru' : target);
 
 	let book = $derived(books[bookIndex]);
 	let lessons = $derived(book.lessons);
 	let lesson = $derived(lessons[lessonIndex]);
 	let sections = $derived(lesson.sections);
+	// Языки, которые реально есть в строках текущего урока
+	let langs = $derived.by(() => {
+		const has = new Set<Language>();
+		for (const s of sections) {
+			const c = s.content;
+			const lines = c.type === 'vocab' ? c.words : c.pairs;
+			for (const l of lines) {
+				for (const k of LANG_ORDER) if (l[k] !== undefined) has.add(k);
+			}
+		}
+		return LANG_ORDER.filter((k) => has.has(k));
+	});
 	let total = $derived(sections.length);
 	let section = $derived(sections[currentIndex]);
 	let canSwipe = $derived(section.swipeable);
@@ -50,10 +66,20 @@
 		}
 	}
 
-	function getEsVoice(): SpeechSynthesisVoice | undefined {
-		return voices.find(v => v.lang === 'es-ES')
-			|| voices.find(v => v.lang === 'es-MX')
-			|| voices.find(v => v.lang.startsWith('es'));
+	function getVoice(): SpeechSynthesisVoice | undefined {
+		const want = LANG_TTS[target];
+		return voices.find(v => v.lang === want)
+			|| voices.find(v => v.lang.startsWith(want.slice(0, 2)));
+	}
+
+	/** Текст строки на текущем языке (для текста со свайпом). */
+	function text(l: Line): string {
+		return l[lang] ?? l.es;
+	}
+
+	/** Текст строки на изучаемом языке — его озвучиваем и показываем рядом с русским. */
+	function speakText(l: Line): string {
+		return l[target] ?? l.es;
 	}
 
 	async function speak(text: string) {
@@ -63,12 +89,12 @@
 		speaking = true;
 		speakingText = text;
 		if (useNativeTts && nativeTts) {
-			try { await nativeTts.speak({ text, lang: 'es-ES', rate: 0.85 }); } catch {}
+			try { await nativeTts.speak({ text, lang: LANG_TTS[target], rate: 0.85 }); } catch {}
 			speaking = false; speakingText = '';
 		} else {
 			const u = new SpeechSynthesisUtterance(text);
-			u.lang = 'es-ES'; u.rate = 0.85;
-			const v = getEsVoice(); if (v) u.voice = v;
+			u.lang = LANG_TTS[target]; u.rate = 0.85;
+			const v = getVoice(); if (v) u.voice = v;
 			u.onend = () => { speaking = false; speakingText = ''; };
 			u.onerror = () => { speaking = false; speakingText = ''; };
 			window.speechSynthesis.speak(u);
@@ -85,10 +111,7 @@
 		if (!ttsSupported) return;
 		if (speaking) { await stopSpeaking(); return; }
 		const c = section.content;
-		let texts: string[] = [];
-		if (c.type === 'parallel') texts = c.pairs.map(p => p.es);
-		else if (c.type === 'grammar') texts = c.pairs.map(p => p.es);
-		else if (c.type === 'vocab') texts = c.words.map(w => w.es);
+		const texts = (c.type === 'vocab' ? c.words : c.pairs).map(speakText);
 		speaking = true;
 		await speakQueue(texts);
 	}
@@ -97,12 +120,12 @@
 		if (texts.length === 0 || !speaking) { speaking = false; speakingText = ''; return; }
 		speakingText = texts[0];
 		if (useNativeTts && nativeTts) {
-			try { await nativeTts.speak({ text: texts[0], lang: 'es-ES', rate: 0.85 }); } catch {}
+			try { await nativeTts.speak({ text: texts[0], lang: LANG_TTS[target], rate: 0.85 }); } catch {}
 			if (speaking) await speakQueue(texts.slice(1));
 		} else {
 			const u = new SpeechSynthesisUtterance(texts[0]);
-			u.lang = 'es-ES'; u.rate = 0.85;
-			const v = getEsVoice(); if (v) u.voice = v;
+			u.lang = LANG_TTS[target]; u.rate = 0.85;
+			const v = getVoice(); if (v) u.voice = v;
 			u.onend = () => { if (speaking) speakQueue(texts.slice(1)); };
 			u.onerror = () => { speaking = false; speakingText = ''; };
 			window.speechSynthesis.speak(u);
@@ -117,7 +140,16 @@
 
 	function toggleLang() {
 		if (!canSwipe) return;
-		lang = lang === 'es' ? 'ru' : 'es';
+		translated = !translated;
+	}
+
+	/** Чип языка: иностранный — выбрать как изучаемый, RU — показать/скрыть перевод. */
+	function pickLang(l: Language) {
+		if (l === 'ru') translated = !translated;
+		else {
+			target = l;
+			translated = false;
+		}
 	}
 
 	// Vertical swipe for section navigation
@@ -162,14 +194,16 @@
 		bookIndex = i;
 		lessonIndex = 0;
 		currentIndex = 0;
-		lang = 'es';
+		target = 'es';
+		translated = false;
 		stopSpeaking();
 	}
 
 	function selectLesson(i: number) {
 		lessonIndex = i;
 		currentIndex = 0;
-		lang = 'es';
+		target = 'es';
+		translated = false;
 		stopSpeaking();
 	}
 
@@ -191,9 +225,9 @@
 		if (longPressTimer) { clearTimeout(longPressTimer); longPressTimer = null; }
 	}
 
-	let langLabel = $derived(lang === 'es' ? 'ES' : 'RU');
+	let langLabel = $derived(LANG_LABEL[lang]);
 	let footerHint = $derived.by(() => {
-		if (canSwipe) return lang === 'es' ? '← свайп → RU' : '← свайп → ES';
+		if (canSwipe) return lang === 'ru' ? `← свайп → ${LANG_LABEL[target]}` : '← свайп → RU';
 		return 'долгое нажатие = озвучить';
 	});
 
@@ -234,7 +268,15 @@
 					>{l.title}</button>
 				{/each}
 			</div>
-			{#if canSwipe}
+			{#if langs.length > 2}
+				<div class="lang-chips">
+					{#each langs as l (l)}
+						<button class="lang-chip" class:active={lang === l} onclick={() => pickLang(l)}>
+							<span class="lang-dot {l}"></span>{LANG_LABEL[l]}
+						</button>
+					{/each}
+				</div>
+			{:else if canSwipe}
 				<button class="lang-pill" onclick={toggleLang}>
 					<span class="lang-dot" class:es={lang === 'es'} class:ru={lang === 'ru'}></span>
 					{langLabel}
@@ -262,11 +304,13 @@
 					{#each section.content.pairs as pair, i (i)}
 						<p
 							class="line"
-							ontouchstart={() => onLongPressStart(pair.es)}
+							class:rtl={lang === 'ar'}
+							dir={lang === 'ar' ? 'rtl' : 'ltr'}
+							ontouchstart={() => onLongPressStart(text(pair))}
 							ontouchend={onLongPressEnd}
 							ontouchcancel={onLongPressEnd}
-							class:speaking={speaking && speakingText === pair.es}
-						>{lang === 'es' ? pair.es : pair.ru}</p>
+							class:speaking={speaking && speakingText === text(pair)}
+						>{text(pair)}</p>
 					{/each}
 				</div>
 
@@ -277,12 +321,12 @@
 						<div
 							class="example-pair"
 							role="button" tabindex="0"
-							ontouchstart={() => onLongPressStart(pair.es)}
+							ontouchstart={() => onLongPressStart(speakText(pair))}
 							ontouchend={onLongPressEnd}
 							ontouchcancel={onLongPressEnd}
-							class:speaking={speaking && speakingText === pair.es}
+							class:speaking={speaking && speakingText === speakText(pair)}
 						>
-							<span class="primary">{pair.es}</span>
+							<span class="primary" class:rtl={target === 'ar'} dir={target === 'ar' ? 'rtl' : 'ltr'}>{speakText(pair)}</span>
 							<span class="secondary">{pair.ru}</span>
 						</div>
 					{/each}
@@ -294,12 +338,12 @@
 						<div
 							class="vocab-line"
 							role="button" tabindex="0"
-							ontouchstart={() => onLongPressStart(w.es)}
+							ontouchstart={() => onLongPressStart(speakText(w))}
 							ontouchend={onLongPressEnd}
 							ontouchcancel={onLongPressEnd}
-							class:speaking={speaking && speakingText === w.es}
+							class:speaking={speaking && speakingText === speakText(w)}
 						>
-							<span class="word">{w.es}</span>
+							<span class="word" class:rtl={target === 'ar'} dir={target === 'ar' ? 'rtl' : 'ltr'}>{speakText(w)}</span>
 							<span class="meaning">{w.ru}</span>
 						</div>
 					{/each}
@@ -465,6 +509,43 @@
 	}
 	.lang-dot.es { background: #5b7cf7; }
 	.lang-dot.ru { background: #f56585; }
+	.lang-dot.fr { background: #4dcba0; }
+	.lang-dot.ar { background: #f5a623; }
+
+	.lang-chips {
+		flex-shrink: 0;
+		display: flex;
+		gap: 0.25rem;
+	}
+
+	.lang-chip {
+		display: flex;
+		align-items: center;
+		gap: 0.3rem;
+		background: rgba(255,255,255,0.06);
+		border: none;
+		color: #667;
+		font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+		font-size: 0.7rem;
+		font-weight: 700;
+		padding: 0.3rem 0.55rem;
+		border-radius: 20px;
+		cursor: pointer;
+		letter-spacing: 0.5px;
+		transition: all 0.2s;
+	}
+	.lang-chip:active { transform: scale(0.95); }
+	.lang-chip.active {
+		background: rgba(255,255,255,0.16);
+		color: #e8e8f0;
+	}
+
+	/* Арабский: справа налево, системный шрифт и размер покрупнее */
+	.rtl {
+		font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Geeza Pro', 'Noto Naskh Arabic', sans-serif;
+		font-size: 1.2em;
+		line-height: 1.9;
+	}
 
 	/* Main */
 	main {
