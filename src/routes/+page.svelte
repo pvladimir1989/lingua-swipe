@@ -194,7 +194,7 @@
 		bookIndex = i;
 		lessonIndex = 0;
 		currentIndex = 0;
-		target = 'es';
+		target = books[i].lessons[0].lang ?? 'es';
 		translated = false;
 		stopSpeaking();
 	}
@@ -202,7 +202,7 @@
 	function selectLesson(i: number) {
 		lessonIndex = i;
 		currentIndex = 0;
-		target = 'es';
+		target = lessons[i].lang ?? 'es';
 		translated = false;
 		stopSpeaking();
 	}
@@ -268,21 +268,22 @@
 					>{l.title}</button>
 				{/each}
 			</div>
-			{#if langs.length > 2}
-				<div class="lang-chips">
-					{#each langs as l (l)}
-						<button class="lang-chip" class:active={lang === l} onclick={() => pickLang(l)}>
-							<span class="lang-dot {l}"></span>{LANG_LABEL[l]}
-						</button>
-					{/each}
-				</div>
-			{:else if canSwipe}
+			{#if langs.length < 3 && canSwipe}
 				<button class="lang-pill" onclick={toggleLang}>
 					<span class="lang-dot" class:es={lang === 'es'} class:ru={lang === 'ru'}></span>
 					{langLabel}
 				</button>
 			{/if}
 		</div>
+		{#if langs.length > 2}
+			<div class="lang-chips">
+				{#each langs as l (l)}
+					<button class="lang-chip" class:active={lang === l} onclick={() => pickLang(l)}>
+						<span class="lang-dot {l}"></span>{LANG_LABEL[l]}
+					</button>
+				{/each}
+			</div>
+		{/if}
 	</header>
 
 	<!-- Main content -->
@@ -316,7 +317,9 @@
 
 			{:else if section.content.type === 'grammar'}
 				<div class="text-block">
-					<div class="explanation">{section.content.explanation}</div>
+					{#if section.content.explanation}
+						<div class="explanation">{section.content.explanation}</div>
+					{/if}
 					{#each section.content.pairs as pair, i (i)}
 						<div
 							class="example-pair"
@@ -511,11 +514,12 @@
 	.lang-dot.ru { background: #f56585; }
 	.lang-dot.fr { background: #4dcba0; }
 	.lang-dot.ar { background: #f5a623; }
+	.lang-dot.en { background: #38bdf8; }
 
 	.lang-chips {
-		flex-shrink: 0;
 		display: flex;
-		gap: 0.25rem;
+		gap: 0.3rem;
+		margin-top: 0.45rem;
 	}
 
 	.lang-chip {

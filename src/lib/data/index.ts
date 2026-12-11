@@ -2,6 +2,7 @@ import type { Book } from '$lib/types';
 import { sections as s58 } from './leccion-58';
 import { sections as s59 } from './leccion-59';
 import { sections as m01 } from './mis-01';
+import { babyLessons } from './mis-baby';
 
 export const books: Book[] = [
 	{
@@ -31,7 +32,8 @@ export const books: Book[] = [
 				title: 'Урок 1',
 				subtitle: 'La carta',
 				sections: m01
-			}
+			},
+			...babyLessons
 		]
 	}
 ];
