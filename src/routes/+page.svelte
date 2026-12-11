@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { books } from '$lib/data';
+	import { fetchContent, loadCachedContent } from '$lib/content';
 	import { LANG_LABEL, LANG_ORDER, LANG_TTS } from '$lib/langs';
-	import type { Language, Line } from '$lib/types';
+	import type { Book, Language, Line } from '$lib/types';
 
 	let bookIndex = $state(0);
 	let lessonIndex = $state(0);
@@ -11,10 +11,13 @@
 	let translated = $state(false);
 	let lang = $derived<Language>(translated ? 'ru' : target);
 
-	let book = $derived(books[bookIndex]);
-	let lessons = $derived(book.lessons);
-	let lesson = $derived(lessons[lessonIndex]);
-	let sections = $derived(lesson.sections);
+	// Тексты приходят из content.json: сначала кэш, затем свежая версия
+	let books = $state<Book[]>(loadCachedContent() ?? []);
+
+	let book = $derived(books[Math.min(bookIndex, books.length - 1)]);
+	let lessons = $derived<Book['lessons']>(book?.lessons ?? []);
+	let lesson = $derived(lessons[Math.min(lessonIndex, lessons.length - 1)]);
+	let sections = $derived(lesson?.sections ?? []);
 	// Языки, которые реально есть в строках текущего урока
 	let langs = $derived.by(() => {
 		const has = new Set<Language>();
@@ -28,13 +31,23 @@
 		return LANG_ORDER.filter((k) => has.has(k));
 	});
 	let total = $derived(sections.length);
-	let section = $derived(sections[currentIndex]);
-	let canSwipe = $derived(section.swipeable);
-	let progress = $derived((currentIndex + 1) / total);
+	let section = $derived(sections[Math.min(currentIndex, total - 1)]);
+	let canSwipe = $derived(section?.swipeable ?? false);
+	let progress = $derived(total ? (Math.min(currentIndex, total - 1) + 1) / total : 0);
+
+	async function refreshContent() {
+		const firstLoad = books.length === 0;
+		try {
+			books = await fetchContent();
+		} catch {
+			return; // остаёмся на кэше или на вшитой копии
+		}
+		if (firstLoad) target = books[0]?.lessons[0]?.lang ?? 'es';
+	}
 
 	// Section type colors
 	let sectionColor = $derived.by(() => {
-		const t = section.content.type;
+		const t = section?.content.type;
 		if (t === 'parallel') return '#5b7cf7';
 		if (t === 'grammar') return '#9b6dff';
 		return '#4dcba0';
@@ -49,6 +62,7 @@
 	let voices = $state<SpeechSynthesisVoice[]>([]);
 
 	$effect(() => { initTts(); });
+	$effect(() => { refreshContent(); });
 
 	async function initTts() {
 		try {
@@ -108,7 +122,7 @@
 	}
 
 	async function speakAll() {
-		if (!ttsSupported) return;
+		if (!ttsSupported || !section) return;
 		if (speaking) { await stopSpeaking(); return; }
 		const c = section.content;
 		const texts = (c.type === 'vocab' ? c.words : c.pairs).map(speakText);
@@ -233,7 +247,7 @@
 
 	// Section icon
 	let sectionIcon = $derived.by(() => {
-		const t = section.content.type;
+		const t = section?.content.type;
 		if (t === 'parallel') return '💬';
 		if (t === 'grammar') return '📐';
 		return '📖';
@@ -293,6 +307,7 @@
 		ontouchend={onTouchEnd}
 		style="transform: translateX({swiping && canSwipe ? deltaX * 0.3 : 0}px)"
 	>
+		{#if section}
 		<div class="card" class:flip-in={animating}>
 			<!-- Section title inside card -->
 			<div class="section-header">
@@ -353,6 +368,9 @@
 				</div>
 			{/if}
 		</div>
+		{:else}
+			<div class="loading">Загружаем тексты…</div>
+		{/if}
 	</main>
 
 	<!-- Bottom navigation -->
@@ -575,6 +593,16 @@
 	@keyframes flipIn {
 		0% { opacity: 0; transform: translateX(20px); }
 		100% { opacity: 1; transform: translateX(0); }
+	}
+
+	.loading {
+		height: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		color: #556;
+		font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+		font-size: 0.85rem;
 	}
 
 	/* Section header inside card */

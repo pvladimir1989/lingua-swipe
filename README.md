@@ -40,3 +40,11 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+
+## Texts
+
+All lesson texts live in `static/content.json`. The app loads this file at startup: first the copy cached on the device, then the fresh one. In the Android app a bundled copy is the fallback when there is no network.
+
+To change the texts, edit `static/content.json` and push to `main`. GitHub Pages republishes the file in a couple of minutes, and both the web app and the installed Android app pick it up on the next launch. No new APK is needed.
+
+`npm run check` validates the file; the same check runs in both GitHub workflows. The structure follows `src/lib/types/index.ts`: books → lessons → sections, with lines in `es` and `ru` and optional `en`, `fr`, `ar`.

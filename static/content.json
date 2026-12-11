@@ -1,0 +1,2021 @@
+[
+	{
+		"id": "self-study",
+		"title": "Самоучитель",
+		"lessons": [
+			{
+				"id": "58",
+				"title": "Leccion 58",
+				"subtitle": "Порядок слов · Место местоимений",
+				"sections": [
+					{
+						"id": "text",
+						"title": "Текст: La risa",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"es": "...La alegria destierra el estado morboso de las almas; la alegria, riente, expresiva, de sonoras alas, se mueve en un ambiente sano y vivificador.",
+									"ru": "...Радость изгоняет болезненное состояние души; радость, смеющаяся, выразительная, на звонких крыльях, движется в здоровой и живительной атмосфере."
+								},
+								{
+									"es": "Su trueno jovial, su carcajada, es como las descargas electricas, que purifican la atmosfera.",
+									"ru": "Её весёлый гром, её хохот — как электрические разряды, которые очищают атмосферу."
+								},
+								{
+									"es": "Y en este siglo de crisis intelectuales, de agitacion moral, de decaimientos, de enfermedades del alma, la risa ha podido ser torre de asilo, lugar de salvamento, para los que se allegan a sus dominios y se acogen bajo sus banderas...",
+									"ru": "И в этот век умственных кризисов, морального волнения, упадка, болезней души, смех мог быть башней-убежищем, местом спасения для тех, кто стремится в его владения и укрывается под его знамёнами..."
+								},
+								{
+									"es": "¡Bendigamos la risa!",
+									"ru": "Да славится смех!"
+								},
+								{
+									"es": "¡Bendigamos la risa, porque ella libra al mundo de la noche!",
+									"ru": "Да славится смех, ибо он освобождает мир от ночи!"
+								},
+								{
+									"es": "¡Bendigamosla, porque ella es la luz de la aurora, el carmin del sol, el trino del pajaro!..",
+									"ru": "Да славится он, ибо он — свет утренней зари, багрянец солнца, трель птицы!.."
+								},
+								{
+									"es": "¡Bendigamosla, porque ella esta en el ala de la mariposa, en el caliz del clavel lleno de rocio!..",
+									"ru": "Да славится он, ибо он — на крыле бабочки, в чашечке гвоздики, полной росы!.."
+								},
+								{
+									"es": "¡Bendigamosla, porque ella es la salvacion, la lanza y el escudo!...",
+									"ru": "Да славится он, ибо он — спасение, копьё и щит!..."
+								}
+							]
+						}
+					},
+					{
+						"id": "vocab",
+						"title": "Словарь",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"es": "la risa",
+									"ru": "смех"
+								},
+								{
+									"es": "desterrar",
+									"ru": "изгонять, отгонять от себя"
+								},
+								{
+									"es": "el estado",
+									"ru": "состояние; положение"
+								},
+								{
+									"es": "morboso, -a",
+									"ru": "больной; болезненный"
+								},
+								{
+									"es": "expresivo, -a",
+									"ru": "выразительный, экспрессивный"
+								},
+								{
+									"es": "sonoro, -a",
+									"ru": "звонкий, гулкий"
+								},
+								{
+									"es": "el ala",
+									"ru": "крыло"
+								},
+								{
+									"es": "moverse",
+									"ru": "двигаться"
+								},
+								{
+									"es": "el ambiente",
+									"ru": "обстановка, среда, атмосфера"
+								},
+								{
+									"es": "sano, -a",
+									"ru": "здоровый, целый, невредимый"
+								},
+								{
+									"es": "vivificador, -a",
+									"ru": "живительный"
+								},
+								{
+									"es": "el trueno",
+									"ru": "гром; грохот"
+								},
+								{
+									"es": "jovial",
+									"ru": "весёлый, жизнерадостный"
+								},
+								{
+									"es": "la carcajada",
+									"ru": "хохот, взрыв смеха"
+								},
+								{
+									"es": "la descarga",
+									"ru": "разряд"
+								},
+								{
+									"es": "electrico, -a",
+									"ru": "электрический"
+								},
+								{
+									"es": "purificar",
+									"ru": "очищать, чистить"
+								},
+								{
+									"es": "el siglo",
+									"ru": "столетие, век"
+								},
+								{
+									"es": "intelectual",
+									"ru": "умственный, интеллектуальный"
+								},
+								{
+									"es": "la agitacion",
+									"ru": "волнение; возбуждение; агитация"
+								},
+								{
+									"es": "moral",
+									"ru": "моральный, нравственный"
+								},
+								{
+									"es": "el decaimiento",
+									"ru": "упадок, разрушение"
+								},
+								{
+									"es": "la enfermedad",
+									"ru": "болезнь, недуг"
+								},
+								{
+									"es": "la torre",
+									"ru": "башня, вышка"
+								},
+								{
+									"es": "el asilo",
+									"ru": "убежище; приют"
+								},
+								{
+									"es": "el salvamento",
+									"ru": "спасение"
+								},
+								{
+									"es": "allegarse",
+									"ru": "тянуться; соединяться; стремиться"
+								},
+								{
+									"es": "el dominio",
+									"ru": "власть, господство"
+								},
+								{
+									"es": "acogerse",
+									"ru": "укрываться"
+								},
+								{
+									"es": "la bandera",
+									"ru": "знамя, флаг"
+								},
+								{
+									"es": "bendecir",
+									"ru": "благословлять, прославлять, славить"
+								},
+								{
+									"es": "librar",
+									"ru": "освобождать; избавлять"
+								},
+								{
+									"es": "la aurora",
+									"ru": "утренняя заря"
+								},
+								{
+									"es": "el trino",
+									"ru": "трель"
+								},
+								{
+									"es": "la mariposa",
+									"ru": "бабочка"
+								},
+								{
+									"es": "el caliz",
+									"ru": "бокал, кубок; чашечка цветка"
+								},
+								{
+									"es": "el rocio",
+									"ru": "роса"
+								},
+								{
+									"es": "la salvacion",
+									"ru": "спасение"
+								},
+								{
+									"es": "la lanza",
+									"ru": "копьё"
+								},
+								{
+									"es": "el escudo",
+									"ru": "щит; герб"
+								}
+							]
+						}
+					},
+					{
+						"id": "word-order",
+						"title": "Порядок слов в предложении",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "В простом предложении порядок слов:\nподлежащее → сказуемое → дополнение\n\nМожно начать дополнением, но тогда оно повторяется местоимением перед глаголом.\n\nПодлежащее после сказуемого:\n• в вопросительных предложениях\n• если предложение начинается наречием\n\nОтрицание no ставится перед глаголом.\n\nВопросительный порядок:\nсказуемое → подлежащее → дополнение",
+							"pairs": [
+								{
+									"es": "Miguel vio a Maria.",
+									"ru": "Михаил увидел Марию."
+								},
+								{
+									"es": "A Maria la vio Miguel.",
+									"ru": "Марию увидел Михаил."
+								},
+								{
+									"es": "¿Adonde vas? — pregunta Juan.",
+									"ru": "Куда ты идёшь? — спрашивает Хуан."
+								},
+								{
+									"es": "En seguida comenzo a cantar Carmen.",
+									"ru": "Сразу начала петь Кармэн."
+								},
+								{
+									"es": "Miguel no vio a Juana.",
+									"ru": "Михаил не видел Хуаны."
+								},
+								{
+									"es": "¿Vio Miguel a Juana?",
+									"ru": "Видел Михаил Хуану?"
+								}
+							]
+						}
+					},
+					{
+						"id": "pronouns",
+						"title": "Место безударных местоимений",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "Местоимение ПЕРЕД глаголом:\n• во всех временах изъявительного, условного, сослагательного наклонения\n\nМестоимение ПОСЛЕ глагола (слитно):\n• повелительное наклонение\n• gerundio\n• инфинитив\n\nИсключение: если перед глаголом стоит другое слово — местоимение перед глаголом.\n\nВ сложных временах — местоимение перед вспомогательным глаголом.\n\nДва местоимения — всегда рядом (оба перед или оба после глагола). 1-е и 2-е лицо всегда перед 3-м.",
+							"pairs": [
+								{
+									"es": "Juana te ve, te veia, te vio, te vera, te veria.",
+									"ru": "Хуана тебя видит, видела, увидела, увидит, увидела бы."
+								},
+								{
+									"es": "¡Tomalo!",
+									"ru": "Возьми это!"
+								},
+								{
+									"es": "¡Dadle el libro!",
+									"ru": "Дайте ему книгу!"
+								},
+								{
+									"es": "¡Quedense aqui!",
+									"ru": "Останьтесь здесь!"
+								},
+								{
+									"es": "Ojala nos lea algo.",
+									"ru": "Хоть бы он нам что-нибудь прочитал."
+								},
+								{
+									"es": "No le molestes.",
+									"ru": "Не мешай ему."
+								},
+								{
+									"es": "Deseo que te quedes.",
+									"ru": "Я желаю, чтобы ты остался."
+								},
+								{
+									"es": "me han comprado",
+									"ru": "мне куплено"
+								},
+								{
+									"es": "habiendome comprado",
+									"ru": "купив мне"
+								},
+								{
+									"es": "te habiamos escrito",
+									"ru": "мы написали тебе"
+								},
+								{
+									"es": "habiendote escrito",
+									"ru": "написав тебе"
+								},
+								{
+									"es": "¡Damelo!",
+									"ru": "Дай мне это!"
+								},
+								{
+									"es": "me lo das",
+									"ru": "ты мне это даёшь"
+								}
+							]
+						}
+					},
+					{
+						"id": "complements",
+						"title": "Дополнения и обстоятельства",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "Порядок при нескольких дополнениях:\nподлежащее → сказуемое → прямое доп. → косвенное доп. → обстоятельство\n\nПорядок можно менять в зависимости от того, что подчёркиваем. Но группа «подлежащее — сказуемое — прямое дополнение» всегда тесно связана.",
+							"pairs": [
+								{
+									"es": "Jose escribio una carta a Miguel ayer.",
+									"ru": "Хосэ написал письмо Михаилу вчера."
+								},
+								{
+									"es": "Ayer Jose escribio una carta a Miguel.",
+									"ru": "Вчера Хосэ написал письмо Михаилу."
+								},
+								{
+									"es": "La carta a Miguel la escribio Jose ayer.",
+									"ru": "Письмо Михаилу написал Хосэ вчера."
+								},
+								{
+									"es": "A Miguel le escribio Jose una carta ayer.",
+									"ru": "Михаилу написал Хосэ письмо вчера."
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"id": "59",
+				"title": "Leccion 59",
+				"subtitle": "Предлоги a, de, en, para · Числительные 100+",
+				"sections": [
+					{
+						"id": "dialog",
+						"title": "Диалог: La division del tiempo",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"es": "— Jose, ayudame en mis tareas — pide Carmencita.",
+									"ru": "— Хосэ, помоги мне в моих заданиях — просит Карменсита."
+								},
+								{
+									"es": "— Bueno, ¿cuanto es una por una?",
+									"ru": "— Хорошо. Сколько будет одинажды один?"
+								},
+								{
+									"es": "— Una por una es una.",
+									"ru": "— Одинажды один — один."
+								},
+								{
+									"es": "— Y ¿cuanto son tres por dos?",
+									"ru": "— А сколько — трижды два?"
+								},
+								{
+									"es": "— Tres por dos son seis.",
+									"ru": "— Трижды два — шесть."
+								},
+								{
+									"es": "— Y ¿una mas seis?",
+									"ru": "— А один прибавить шесть?"
+								},
+								{
+									"es": "— Una mas seis igual a siete.",
+									"ru": "— Один прибавить шесть равняется семь."
+								},
+								{
+									"es": "— Y ¿dieciseis menos once?",
+									"ru": "— А шестнадцать отнять одиннадцать?"
+								},
+								{
+									"es": "— Dieciseis menos once igual a cinco, pero, Jose...",
+									"ru": "— Шестнадцать отнять одиннадцать равняется пять, но Хосэ..."
+								},
+								{
+									"es": "— Espera, contesta primero. ¿Ciento entre veinte?",
+									"ru": "— Подожди, сначала отвечай: сто разделить на двадцать?"
+								},
+								{
+									"es": "— A cinco. Escucha, Jose, quiero decirte...",
+									"ru": "— Пять, но, послушай, Хосэ, я хочу тебе сказать..."
+								},
+								{
+									"es": "— Espera. ¿Y a cuantos estamos?",
+									"ru": "— Подожди, а какое сегодня число?"
+								},
+								{
+									"es": "— Estamos a doce de enero de dos mil veintidos, pero, Jose, esto es demasiado facil, tengo que escribir algo sobre la division del tiempo en general.",
+									"ru": "— Сегодня двенадцатое января 2022 года, но Хосэ, это очень легко, а я должна написать об определении времени вообще."
+								},
+								{
+									"es": "— ¿Por que no lo dijiste en seguida?",
+									"ru": "— Почему же ты об этом сразу не сказала?"
+								},
+								{
+									"es": "— Porque no me dejabas decirtelo.",
+									"ru": "— Потому что ты мне не позволил сказать."
+								},
+								{
+									"es": "— Bueno, escribe pues: „Los historiadores dividen el tiempo en edades, en civilizaciones... los astronomos lo han dividido en siglos, ora en anos, ora en meses, ora en semanas; y las semanas en dias, y los dias en minutos, y los minutos en segundos...",
+									"ru": "— Ну, ладно, тогда пиши: „историки определяют время веками и цивилизацией: астрономы поделили его на столетия, годы, месяцы, недели, а недели делят на дни, дни на минуты, а минуты на секунды..."
+								},
+								{
+									"es": "Los militares no cuentan por anos, sino por campanas...",
+									"ru": "Военные считают время не по годам, а по кампаниям..."
+								},
+								{
+									"es": "Los actores y los cantantes tienen tambien sus campanas, que se llaman temporadas...",
+									"ru": "У артистов и певцов тоже кампании, которые называются сезонами..."
+								},
+								{
+									"es": "Los politicos cuentan por elecciones, por legislaturas, por ministerios. Para ellos empieza el ano cuando se abren las cortes, y se acaba el mundo cuando caen del poder...",
+									"ru": "Политические деятели считают года по выборам или по срокам полномочий законодательных органов, кабинетов министров. Для них год начинается, когда открываются заседания парламента, а мир кончается, когда они теряют власть..."
+								}
+							]
+						}
+					},
+					{
+						"id": "words",
+						"title": "Значение слов и выражений",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "el siglo — век, столетие\nla edad — возраст; исторический период\n\nНазвания месяцев:\nenero — январь, julio — июль\nfebrero — февраль, agosto — август\nmarzo — март, septiembre — сентябрь\nabril — апрель, octubre — октябрь\nmayo — май, noviembre — ноябрь\njunio — июнь, diciembre — декабрь\n\nВыражения:\nciento entre veinte — раздели сто на двадцать\n¿a cuantos estamos? — какое сегодня число?",
+							"pairs": [
+								{
+									"es": "el siglo",
+									"ru": "век, столетие"
+								},
+								{
+									"es": "la edad",
+									"ru": "век человека"
+								},
+								{
+									"es": "Vivimos en el siglo veintiuno.",
+									"ru": "Мы живем в XXI веке."
+								},
+								{
+									"es": "¿Que edad tienes?",
+									"ru": "Сколько тебе лет?"
+								},
+								{
+									"es": "enero / febrero / marzo / abril / mayo / junio",
+									"ru": "январь / февраль / март / апрель / май / июнь"
+								},
+								{
+									"es": "julio / agosto / septiembre / octubre / noviembre / diciembre",
+									"ru": "июль / август / сентябрь / октябрь / ноябрь / декабрь"
+								},
+								{
+									"es": "ciento entre veinte",
+									"ru": "раздели сто на двадцать"
+								},
+								{
+									"es": "¿a cuantos estamos?",
+									"ru": "какое сегодня число?"
+								}
+							]
+						}
+					},
+					{
+						"id": "prepositions",
+						"title": "Предлоги a, de, en, para",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "a = в, на, к, по, у\n• a casa — домой (устойчивый оборот)\n• a las dos — в два часа (время)\n• a la espanola — по-испански\n• a 10 pesetas el metro — по 10 песет за метр (цена)\n• признак дательного падежа\n• признак винительного падежа (лицо)\n• орудие действия\n• a + инфинитив = si (условие)\n• al + инфинитив = деепричастие / «когда»\n\nde = от, из, с\n• родительный падеж\n• принадлежность\n\nen = в, на\n• место (где? куда?)\n\npara = для, чтобы, к\n• para + инфинитив — чтобы\n• estar para + инфинитив — быть готовым",
+							"pairs": [
+								{
+									"es": "a casa",
+									"ru": "домой"
+								},
+								{
+									"es": "a las dos",
+									"ru": "в два часа"
+								},
+								{
+									"es": "a instancias de (mi amigo)",
+									"ru": "по настоянию (моего друга)"
+								},
+								{
+									"es": "a la espanola",
+									"ru": "по-испански"
+								},
+								{
+									"es": "a 10 pesetas el metro",
+									"ru": "по 10 песет метр"
+								},
+								{
+									"es": "Doy el libro a mi maestro.",
+									"ru": "Я даю книгу учителю."
+								},
+								{
+									"es": "Veo a Juana.",
+									"ru": "Я вижу Хуану."
+								},
+								{
+									"es": "Los vencieron a hierro.",
+									"ru": "Победили мечом."
+								},
+								{
+									"es": "A ser esto verdad, te diria...",
+									"ru": "Если бы это была правда, я бы тебе сказала..."
+								},
+								{
+									"es": "Al entrar en el cuarto vi a Juan.",
+									"ru": "Войдя в комнату, я увидел Хуана."
+								},
+								{
+									"es": "Lo recibi de Juan.",
+									"ru": "Я получил это от Хуана."
+								},
+								{
+									"es": "Sali de casa.",
+									"ru": "Я вышел из дому."
+								},
+								{
+									"es": "La nina de los ojos negros.",
+									"ru": "Черноглазая девочка."
+								},
+								{
+									"es": "Esta alli de criada.",
+									"ru": "Она там работает служанкой."
+								},
+								{
+									"es": "El libro de Juan.",
+									"ru": "Книга Хуана."
+								},
+								{
+									"es": "Estoy en casa.",
+									"ru": "Я дома."
+								},
+								{
+									"es": "Entro en casa.",
+									"ru": "Я вхожу в дом."
+								},
+								{
+									"es": "De dia en dia.",
+									"ru": "День ото дня; с каждым днём."
+								},
+								{
+									"es": "para ganar",
+									"ru": "чтобы заработать"
+								},
+								{
+									"es": "para Juan",
+									"ru": "для Хуана"
+								},
+								{
+									"es": "estoy para ir",
+									"ru": "я готов пойти"
+								}
+							]
+						}
+					},
+					{
+						"id": "numbers",
+						"title": "Числительные 100 — 1 000 000",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "Количественные:\n101 — ciento y uno\n200 — doscientos / doscientas\n300 — trescientos, -as\n400 — cuatrocientos, -as\n500 — quinientos, -as\n600 — seiscientos, -as\n700 — setecientos, -as\n800 — ochocientos, -as\n900 — novecientos, -as\n1 000 — mil\n1 000 000 — un millon (de)\n\nВажно:\n• mil не имеет множественного числа\n• миллиард = mil millones\n• 200–900 согласуются в роде: doscientos hombres / doscientas mujeres\n\nПорядковые (от 200):\n200-й ducentesimo · 300-й trecentesimo · 500-й quingentesimo · 1000-й milesimo\n\n• primero → primer, tercero → tercer (перед муж. сущ.)\n• В датах и столетиях только primero порядковое, остальные количественные",
+							"pairs": [
+								{
+									"es": "un millon (de)",
+									"ru": "1 миллион"
+								},
+								{
+									"es": "tres millones (de)",
+									"ru": "3 миллиона"
+								},
+								{
+									"es": "mil millones",
+									"ru": "миллиард (тысяча миллионов)"
+								},
+								{
+									"es": "doscientos hombres",
+									"ru": "двести мужчин"
+								},
+								{
+									"es": "doscientas mujeres",
+									"ru": "двести женщин"
+								},
+								{
+									"es": "primero",
+									"ru": "первый"
+								},
+								{
+									"es": "el primero de junio",
+									"ru": "первое июня"
+								},
+								{
+									"es": "el dos de junio",
+									"ru": "второе июня"
+								},
+								{
+									"es": "el siglo primero y el siglo dos de nuestra era",
+									"ru": "первый и второй век нашей эры"
+								},
+								{
+									"es": "el primer piso",
+									"ru": "первый этаж"
+								},
+								{
+									"es": "el tercer piso",
+									"ru": "третий этаж"
+								},
+								{
+									"es": "el quinto mes",
+									"ru": "пятый месяц"
+								},
+								{
+									"es": "la quinta pagina",
+									"ru": "пятая страница"
+								},
+								{
+									"es": "los primeros alumnos",
+									"ru": "первые ученики"
+								}
+							]
+						}
+					},
+					{
+						"id": "vocab",
+						"title": "Словарь урока",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"es": "la division",
+									"ru": "деление; разделение; распределение"
+								},
+								{
+									"es": "ayudar",
+									"ru": "помогать"
+								},
+								{
+									"es": "la tarea",
+									"ru": "работа, дело; задача; задание"
+								},
+								{
+									"es": "por",
+									"ru": "по, через; из, из-за, в, на"
+								},
+								{
+									"es": "tres por dos",
+									"ru": "трижды два"
+								},
+								{
+									"es": "mas",
+									"ru": "плюс"
+								},
+								{
+									"es": "entre",
+									"ru": "разделить на"
+								},
+								{
+									"es": "igual",
+									"ru": "одинаковый, равный; равняется"
+								},
+								{
+									"es": "el historiador",
+									"ru": "историк"
+								},
+								{
+									"es": "dividir",
+									"ru": "делить, разделить"
+								},
+								{
+									"es": "la edad",
+									"ru": "возраст; век"
+								},
+								{
+									"es": "la civilizacion",
+									"ru": "цивилизация"
+								},
+								{
+									"es": "el astronomo",
+									"ru": "астроном"
+								},
+								{
+									"es": "el siglo",
+									"ru": "столетие, век"
+								},
+								{
+									"es": "el minuto",
+									"ru": "минута"
+								},
+								{
+									"es": "el segundo",
+									"ru": "секунда"
+								},
+								{
+									"es": "el militar",
+									"ru": "военный"
+								},
+								{
+									"es": "la campana",
+									"ru": "кампания"
+								},
+								{
+									"es": "el actor",
+									"ru": "актёр"
+								},
+								{
+									"es": "el cantante",
+									"ru": "певец"
+								},
+								{
+									"es": "las elecciones",
+									"ru": "выборы"
+								},
+								{
+									"es": "la legislatura",
+									"ru": "срок полномочий законодательного органа"
+								},
+								{
+									"es": "caer",
+									"ru": "падать; терять"
+								},
+								{
+									"es": "el ministerio",
+									"ru": "министерство; кабинет министров"
+								}
+							]
+						}
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "my",
+		"title": "Мои тексты",
+		"lessons": [
+			{
+				"id": "mis-01",
+				"title": "Урок 1",
+				"subtitle": "La carta",
+				"sections": [
+					{
+						"id": "text",
+						"title": "Текст: La carta",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"es": "Hace un año encontré una carta vieja en el cajón de mi abuela.",
+									"fr": "Il y a un an, j’ai trouvé une vieille lettre dans le tiroir de ma grand-mère.",
+									"ar": "قبل سنة وجدتُ رسالةً قديمة في درج جدّتي.",
+									"ru": "Год назад я нашёл старое письмо в ящике бабушки."
+								},
+								{
+									"es": "La carta estaba escrita en una lengua que yo no conocía.",
+									"fr": "La lettre était écrite dans une langue que je ne connaissais pas.",
+									"ar": "كانت الرسالة مكتوبةً بلغةٍ لا أعرفها.",
+									"ru": "Письмо было написано на языке, которого я не знал."
+								},
+								{
+									"es": "Mi abuela me dijo que la había recibido de un amigo lejano.",
+									"fr": "Ma grand-mère m’a dit qu’elle l’avait reçue d’un ami lointain.",
+									"ar": "قالت لي جدّتي إنّها تلقّتها من صديقٍ بعيد.",
+									"ru": "Бабушка сказала, что получила его от далёкого друга."
+								},
+								{
+									"es": "Él vivía al otro lado del mar y soñaba con conocer nuestra tierra.",
+									"fr": "Il vivait de l’autre côté de la mer et rêvait de connaître notre pays.",
+									"ar": "كان يعيش في الضفّة الأخرى من البحر ويحلم بأن يزور أرضنا.",
+									"ru": "Он жил по ту сторону моря и мечтал увидеть нашу землю."
+								},
+								{
+									"es": "En la carta describía su ciudad: las calles pequeñas, el río, el mercado por la mañana.",
+									"fr": "Dans la lettre, il décrivait sa ville : les ruelles, la rivière, le marché du matin.",
+									"ar": "وفي الرسالة كان يصف مدينته: الأزقّة الضيّقة، والنهر، والسوق في الصباح.",
+									"ru": "В письме он описывал свой город: узкие улицы, реку, утренний рынок."
+								},
+								{
+									"es": "Nunca vino. Pero su carta sigue viva.",
+									"fr": "Il n’est jamais venu. Mais sa lettre est toujours vivante.",
+									"ar": "لم يأتِ قطّ. لكنّ رسالته ما زالت حيّة.",
+									"ru": "Он так и не приехал. Но его письмо живёт."
+								},
+								{
+									"es": "Y ahora, cuando la leo, siento que hablo con él.",
+									"fr": "Et maintenant, quand je la lis, j’ai l’impression de lui parler.",
+									"ar": "والآن، حين أقرؤها، أشعر أنّني أتحدّث معه.",
+									"ru": "И теперь, когда я его читаю, я чувствую, что говорю с ним."
+								}
+							]
+						}
+					},
+					{
+						"id": "grammar",
+						"title": "Грамматика",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "Hace un año + глагол в прошедшем = «год назад я …».\nImperfecto описывает фон (vivía, soñaba), indefinido — законченное действие (encontré, vino).",
+							"pairs": [
+								{
+									"es": "Hace un año encontré una carta.",
+									"fr": "Il y a un an, j’ai trouvé une lettre.",
+									"ar": "قبل سنة وجدتُ رسالة.",
+									"ru": "Год назад я нашёл письмо."
+								},
+								{
+									"es": "Mi abuela me dijo que la había recibido.",
+									"fr": "Ma grand-mère m’a dit qu’elle l’avait reçue.",
+									"ar": "قالت لي جدّتي إنّها تلقّتها.",
+									"ru": "Бабушка сказала, что получила его."
+								},
+								{
+									"es": "Él vivía al otro lado del mar.",
+									"fr": "Il vivait de l’autre côté de la mer.",
+									"ar": "كان يعيش في الضفّة الأخرى من البحر.",
+									"ru": "Он жил по ту сторону моря."
+								},
+								{
+									"es": "Soñaba con conocer nuestra tierra.",
+									"fr": "Il rêvait de connaître notre pays.",
+									"ar": "كان يحلم بأن يزور أرضنا.",
+									"ru": "Он мечтал увидеть нашу землю."
+								}
+							]
+						}
+					},
+					{
+						"id": "vocab",
+						"title": "Словарь",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"es": "el año",
+									"fr": "l’année",
+									"ar": "السنة",
+									"ru": "год"
+								},
+								{
+									"es": "la carta",
+									"fr": "la lettre",
+									"ar": "الرسالة",
+									"ru": "письмо"
+								},
+								{
+									"es": "el cajón",
+									"fr": "le tiroir",
+									"ar": "الدرج",
+									"ru": "ящик"
+								},
+								{
+									"es": "la lengua",
+									"fr": "la langue",
+									"ar": "اللغة",
+									"ru": "язык"
+								},
+								{
+									"es": "el amigo",
+									"fr": "l’ami",
+									"ar": "الصديق",
+									"ru": "друг"
+								},
+								{
+									"es": "la tierra",
+									"fr": "la terre",
+									"ar": "الأرض",
+									"ru": "земля"
+								},
+								{
+									"es": "la calle",
+									"fr": "la rue",
+									"ar": "الشارع",
+									"ru": "улица"
+								},
+								{
+									"es": "el río",
+									"fr": "la rivière",
+									"ar": "النهر",
+									"ru": "река"
+								},
+								{
+									"es": "el mercado",
+									"fr": "le marché",
+									"ar": "السوق",
+									"ru": "рынок"
+								},
+								{
+									"es": "la mañana",
+									"fr": "le matin",
+									"ar": "الصباح",
+									"ru": "утро"
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"id": "baby-day",
+				"title": "Малыш: день",
+				"subtitle": "Рассказ о дне",
+				"lang": "en",
+				"sections": [
+					{
+						"id": "text",
+						"title": "Рассказ о дне",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"en": "I spent the day with my three-month-old son.",
+									"es": "Pasé el día con mi hijo de tres meses.",
+									"ar": "قضيت اليوم مع ابني البالغ من العمر ثلاثة أشهر.",
+									"ru": "Я провёл день со своим трёхмесячным сыном."
+								},
+								{
+									"en": "I had to wake my son up because he had to eat.",
+									"es": "Tuve que despertar a mi hijo porque tenía que comer.",
+									"ar": "اضطررت إلى إيقاظ ابني لأنه كان عليه أن يأكل.",
+									"ru": "Мне пришлось разбудить сына, потому что ему нужно было поесть."
+								},
+								{
+									"en": "I dressed my son, and we went for a walk with his grandfather.",
+									"es": "Vestí a mi hijo y salimos a pasear con su abuelo.",
+									"ar": "ألبست ابني ملابسه وخرجنا للتنزه مع جده.",
+									"ru": "Я одел сына, и мы с дедушкой пошли гулять."
+								},
+								{
+									"en": "Two hours later, we came back home, played, and my son fell asleep.",
+									"es": "Dos horas después volvimos a casa, jugamos y mi hijo se quedó dormido.",
+									"ar": "بعد ساعتين عدنا إلى المنزل ولعبنا ثم نام ابني.",
+									"ru": "Через два часа мы вернулись домой, поиграли, и сын уснул."
+								}
+							]
+						}
+					},
+					{
+						"id": "words",
+						"title": "Слова для рассказа",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"en": "during the day",
+									"es": "durante el día",
+									"ar": "خلال النهار",
+									"ru": "в течение дня"
+								},
+								{
+									"en": "to describe",
+									"es": "describir",
+									"ar": "يصف",
+									"ru": "описывать"
+								},
+								{
+									"en": "to put an idea into words",
+									"es": "expresar una idea con palabras",
+									"ar": "يعبر عن فكرة",
+									"ru": "выразить мысль словами"
+								},
+								{
+									"en": "to ask a question",
+									"es": "hacer una pregunta",
+									"ar": "يطرح سؤالا",
+									"ru": "задать вопрос"
+								},
+								{
+									"en": "I had to wake my son up",
+									"es": "Tuve que despertar a mi hijo",
+									"ar": "اضطررت إلى إيقاظ ابني",
+									"ru": "мне пришлось разбудить сына"
+								},
+								{
+									"en": "He had to eat",
+									"es": "Tenía que comer",
+									"ar": "كان عليه أن يأكل",
+									"ru": "ему нужно было поесть"
+								},
+								{
+									"en": "He is three months old",
+									"es": "Tiene tres meses",
+									"ar": "عمره ثلاثة أشهر",
+									"ru": "ему три месяца"
+								},
+								{
+									"en": "grandfather / grandpa",
+									"es": "abuelo",
+									"ar": "الجد",
+									"ru": "дедушка"
+								},
+								{
+									"en": "outside",
+									"es": "fuera / en la calle",
+									"ar": "في الخارج",
+									"ru": "на улице"
+								},
+								{
+									"en": "two hours later",
+									"es": "dos horas después",
+									"ar": "بعد ساعتين",
+									"ru": "через два часа"
+								},
+								{
+									"en": "I dressed my son",
+									"es": "Vestí a mi hijo",
+									"ar": "ألبست ابني ملابسه",
+									"ru": "я одел сына"
+								},
+								{
+									"en": "he fell asleep",
+									"es": "se quedó dormido",
+									"ar": "نام",
+									"ru": "он заснул"
+								},
+								{
+									"en": "he was in a good mood",
+									"es": "estaba de buen humor",
+									"ar": "كان في مزاج جيد",
+									"ru": "он был в хорошем настроении"
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"id": "baby-practice",
+				"title": "Практика",
+				"subtitle": "Рассказы из испанской практики",
+				"sections": [
+					{
+						"id": "story1",
+						"title": "Рассказ 1",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"es": "Por la mañana fuimos al hospital con mi hijo, su madre y su abuela.",
+									"ru": "Утром мы поехали в больницу с моим сыном, его мамой и бабушкой."
+								},
+								{
+									"es": "Después de la visita, regresamos a casa.",
+									"ru": "После посещения мы вернулись домой."
+								},
+								{
+									"es": "Como siempre, mi hijo tomó leche y se quedó dormido.",
+									"ru": "Как обычно, сын выпил молоко и заснул."
+								},
+								{
+									"es": "Cuando se despertó, estaba de buen humor.",
+									"ru": "Когда он проснулся, у него было хорошее настроение."
+								},
+								{
+									"es": "Jugó con sus juguetes y yo lo cuidaba.",
+									"ru": "Он играл с игрушками, а я за ним присматривал."
+								}
+							]
+						}
+					},
+					{
+						"id": "story2",
+						"title": "Рассказ 2",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"es": "Antes de salir, lo vestí con ropa abrigada: le puse un body de manga larga y un gorrito.",
+									"ru": "Перед выходом я одел его тепло: надел боди с длинными рукавами и шапочку."
+								},
+								{
+									"es": "Después abroché los botones a presión y lo cogí en brazos.",
+									"ru": "Потом застегнул кнопки и взял его на руки."
+								},
+								{
+									"es": "Tras volver a casa, tomó leche.",
+									"ru": "После возвращения домой он выпил молоко."
+								},
+								{
+									"es": "Le ayudé a eructar y le limpié la barbilla.",
+									"ru": "Я помог ему отрыгнуть воздух и вытер его подбородок."
+								},
+								{
+									"es": "Luego lo acosté en su cuna y se quedó dormido.",
+									"ru": "Затем я уложил его в кроватку, и он заснул."
+								},
+								{
+									"es": "Después de la siesta se despertó de buen humor.",
+									"ru": "После дневного сна он проснулся в хорошем настроении."
+								},
+								{
+									"es": "Le enseñé un juguete suave; estiró la mano para cogerlo e intentó sujetarlo.",
+									"ru": "Я показал ему мягкую игрушку; он протянул руку, чтобы взять её, и попытался удержать."
+								},
+								{
+									"es": "Jugamos un rato mientras yo lo vigilaba de cerca.",
+									"ru": "Мы поиграли немного, а я внимательно за ним следил."
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"id": "baby-sleep",
+				"title": "Сон и прогулка",
+				"subtitle": "Действия, сон и прогулка",
+				"lang": "en",
+				"sections": [
+					{
+						"id": "vocab",
+						"title": "Действия, сон и прогулка",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"en": "pick him up",
+									"es": "cogerlo en brazos",
+									"ar": "أحمله بين ذراعي",
+									"ru": "взять его на руки"
+								},
+								{
+									"en": "lift him into my arms",
+									"es": "levantarlo y cogerlo en brazos",
+									"ar": "أرفعه وأحمله بين ذراعي",
+									"ru": "поднять его к себе на руки"
+								},
+								{
+									"en": "scoop him up",
+									"es": "alzarlo de un movimiento",
+									"ar": "أرفعه بسرعة وأحمله",
+									"ru": "подхватить его на руки"
+								},
+								{
+									"en": "hold him",
+									"es": "tenerlo en brazos",
+									"ar": "أحمله بين ذراعي",
+									"ru": "держать его на руках"
+								},
+								{
+									"en": "put him down",
+									"es": "dejarlo / acostarlo",
+									"ar": "أضعه",
+									"ru": "положить его"
+								},
+								{
+									"en": "lay him down",
+									"es": "acostarlo",
+									"ar": "أضعه مستلقيا",
+									"ru": "положить его лёжа"
+								},
+								{
+									"en": "crib / cot",
+									"es": "cuna",
+									"ar": "سرير طفل",
+									"ru": "детская кроватка"
+								},
+								{
+									"en": "calm down",
+									"es": "tranquilizarse",
+									"ar": "يهدأ",
+									"ru": "успокоиться"
+								},
+								{
+									"en": "calm him down",
+									"es": "tranquilizarlo",
+									"ar": "أهدئه",
+									"ru": "успокоить его"
+								},
+								{
+									"en": "settle down",
+									"es": "tranquilizarse antes de dormir",
+									"ar": "يهدأ ويستعد للنوم",
+									"ru": "успокоиться перед сном"
+								},
+								{
+									"en": "drift off",
+									"es": "quedarse dormido poco a poco",
+									"ar": "يغفو تدريجيا",
+									"ru": "постепенно заснуть"
+								},
+								{
+									"en": "fall asleep",
+									"es": "quedarse dormido",
+									"ar": "ينام",
+									"ru": "заснуть"
+								},
+								{
+									"en": "wake the baby up",
+									"es": "despertar al bebé",
+									"ar": "يوقظ الطفل",
+									"ru": "разбудить ребёнка"
+								},
+								{
+									"en": "go for a walk",
+									"es": "salir a pasear",
+									"ar": "يخرج للتنزه",
+									"ru": "пойти гулять"
+								},
+								{
+									"en": "come back home",
+									"es": "volver a casa",
+									"ar": "يعود إلى المنزل",
+									"ru": "вернуться домой"
+								}
+							]
+						}
+					},
+					{
+						"id": "example",
+						"title": "Пример",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "settle down — успокоиться перед сном; drift off — постепенно заснуть.",
+							"pairs": [
+								{
+									"en": "Every day I put him in his crib, and after a few minutes he settles down and drifts off.",
+									"es": "Todos los días lo acuesto en su cuna y, después de unos minutos, se tranquiliza y se queda dormido.",
+									"ar": "كل يوم أضعه في سريره، وبعد بضع دقائق يهدأ ويغفو.",
+									"ru": "Каждый день я кладу его в кроватку, и через несколько минут он успокаивается и засыпает."
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"id": "baby-clothes",
+				"title": "Одежда",
+				"subtitle": "Одежда, части одежды и застёжки",
+				"lang": "en",
+				"sections": [
+					{
+						"id": "vocab",
+						"title": "Одежда и одевание",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"en": "dress him",
+									"es": "vestirlo",
+									"ar": "ألبسه ملابسه",
+									"ru": "одеть его"
+								},
+								{
+									"en": "dress him in warm clothes",
+									"es": "vestirlo con ropa abrigada",
+									"ar": "ألبسه ملابس دافئة",
+									"ru": "одеть его тепло"
+								},
+								{
+									"en": "put a hat on him",
+									"es": "ponerle un gorrito",
+									"ar": "أضع قبعة على رأسه",
+									"ru": "надеть на него шапочку"
+								},
+								{
+									"en": "put on / take off",
+									"es": "ponerse / quitarse",
+									"ar": "يلبس / يخلع",
+									"ru": "надеть / снять"
+								},
+								{
+									"en": "fasten",
+									"es": "abrochar",
+									"ar": "يغلق المشبك أو الزر",
+									"ru": "застегнуть"
+								},
+								{
+									"en": "fasten the snaps",
+									"es": "abrochar los botones a presión",
+									"ar": "يغلق الأزرار الضاغطة",
+									"ru": "застегнуть кнопки"
+								},
+								{
+									"en": "zip up / unzip",
+									"es": "subir / bajar la cremallera",
+									"ar": "يغلق السحاب / يفتح السحاب",
+									"ru": "застегнуть / расстегнуть молнию"
+								},
+								{
+									"en": "button up / unbutton",
+									"es": "abotonar / desabotonar",
+									"ar": "يغلق الأزرار / يفتح الأزرار",
+									"ru": "застегнуть / расстегнуть пуговицы"
+								},
+								{
+									"en": "onesie / baby bodysuit",
+									"es": "body de bebé",
+									"ar": "بدلة قطعة واحدة للرضيع",
+									"ru": "боди для малыша"
+								},
+								{
+									"en": "long-sleeved onesie",
+									"es": "body de manga larga",
+									"ar": "بدلة قطعة واحدة بأكمام طويلة",
+									"ru": "боди с длинными рукавами"
+								},
+								{
+									"en": "fleece suit",
+									"es": "mono de forro polar",
+									"ar": "بدلة من الصوف الصناعي",
+									"ru": "флисовый комбинезон"
+								},
+								{
+									"en": "snowsuit",
+									"es": "mono de invierno",
+									"ar": "بدلة شتوية مبطنة",
+									"ru": "зимний комбинезон"
+								},
+								{
+									"en": "knitted hat",
+									"es": "gorrito de punto",
+									"ar": "قبعة محبوكة",
+									"ru": "вязаная шапочка"
+								},
+								{
+									"en": "mittens",
+									"es": "manoplas",
+									"ar": "قفازات بلا أصابع منفصلة",
+									"ru": "варежки"
+								}
+							]
+						}
+					},
+					{
+						"id": "parts",
+						"title": "Части одежды и застёжки",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"en": "sleeves",
+									"es": "mangas",
+									"ar": "أكمام",
+									"ru": "рукава"
+								},
+								{
+									"en": "legs of a suit",
+									"es": "perneras del mono",
+									"ar": "ساقا البدلة",
+									"ru": "штанины комбинезона"
+								},
+								{
+									"en": "zipper",
+									"es": "cremallera",
+									"ar": "سحاب",
+									"ru": "молния"
+								},
+								{
+									"en": "button",
+									"es": "botón",
+									"ar": "زر",
+									"ru": "пуговица"
+								},
+								{
+									"en": "buttonhole",
+									"es": "ojal",
+									"ar": "عروة الزر",
+									"ru": "петля для пуговицы"
+								},
+								{
+									"en": "snap",
+									"es": "botón a presión",
+									"ar": "زر ضاغط",
+									"ru": "кнопка-застёжка"
+								},
+								{
+									"en": "string",
+									"es": "cordón",
+									"ar": "خيط / رباط",
+									"ru": "шнурок, верёвочка"
+								},
+								{
+									"en": "hood",
+									"es": "capucha",
+									"ar": "غطاء الرأس",
+									"ru": "капюшон"
+								},
+								{
+									"en": "soft",
+									"es": "suave",
+									"ar": "ناعم",
+									"ru": "мягкий"
+								},
+								{
+									"en": "warm",
+									"es": "abrigado / cálido",
+									"ar": "دافئ",
+									"ru": "тёплый"
+								},
+								{
+									"en": "thick",
+									"es": "grueso",
+									"ar": "سميك",
+									"ru": "толстый, плотный"
+								},
+								{
+									"en": "one-piece",
+									"es": "de una pieza",
+									"ar": "قطعة واحدة",
+									"ru": "цельный"
+								},
+								{
+									"en": "outer layer",
+									"es": "capa exterior",
+									"ar": "الطبقة الخارجية من الملابس",
+									"ru": "верхний слой одежды"
+								},
+								{
+									"en": "underneath",
+									"es": "debajo",
+									"ar": "تحت شيء",
+									"ru": "под чем-то"
+								},
+								{
+									"en": "attached to",
+									"es": "sujeto a",
+									"ar": "مثبت بـ",
+									"ru": "прикреплён к"
+								},
+								{
+									"en": "sewn onto",
+									"es": "cosido a",
+									"ar": "مخيط على",
+									"ru": "пришит к"
+								}
+							]
+						}
+					},
+					{
+						"id": "example",
+						"title": "Пример",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "attached to — прикреплён к; sewn onto — пришит к.",
+							"pairs": [
+								{
+									"en": "We lost one of his mittens even though it was attached to his snowsuit with a string.",
+									"es": "Perdimos una de sus manoplas, aunque estaba atada al mono de invierno con un cordón.",
+									"ar": "فقدنا إحدى قفازاته رغم أنها كانت مربوطة ببدلته الشتوية بخيط.",
+									"ru": "Мы потеряли одну из его варежек, хотя она была привязана шнурком к зимнему комбинезону."
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"id": "baby-feeding",
+				"title": "Кормление",
+				"subtitle": "Кормление и уход",
+				"lang": "en",
+				"sections": [
+					{
+						"id": "vocab",
+						"title": "Кормление и уход",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"en": "feed the baby",
+									"es": "dar de comer al bebé",
+									"ar": "يطعم الرضيع",
+									"ru": "кормить малыша"
+								},
+								{
+									"en": "burp",
+									"es": "eructar",
+									"ar": "يتجشأ",
+									"ru": "отрыгнуть воздух"
+								},
+								{
+									"en": "burp the baby",
+									"es": "ayudar al bebé a eructar",
+									"ar": "يساعد الرضيع على التجشؤ",
+									"ru": "помочь малышу отрыгнуть воздух"
+								},
+								{
+									"en": "wind the baby",
+									"es": "ayudar al bebé a eructar",
+									"ar": "يساعد الرضيع على التجشؤ",
+									"ru": "помочь малышу отрыгнуть воздух; британский вариант"
+								},
+								{
+									"en": "spit up",
+									"es": "devolver un poco de leche",
+									"ar": "يرجع قليلا من الحليب",
+									"ru": "срыгнуть немного молока"
+								},
+								{
+									"en": "wipe off",
+									"es": "limpiar / quitar con un paño",
+									"ar": "يمسح عن سطح شيء",
+									"ru": "вытереть с поверхности"
+								},
+								{
+									"en": "drool",
+									"es": "baba; babear",
+									"ar": "لعاب؛ يسيل لعابه",
+									"ru": "слюна; пускать слюни"
+								},
+								{
+									"en": "bib",
+									"es": "babero",
+									"ar": "مريلة الطفل",
+									"ru": "слюнявчик"
+								},
+								{
+									"en": "wipe away the drool",
+									"es": "limpiarle la baba",
+									"ar": "يمسح اللعاب",
+									"ru": "вытереть слюну"
+								},
+								{
+									"en": "catch the drool",
+									"es": "recoger la baba",
+									"ar": "يمتص اللعاب",
+									"ru": "впитывать слюну"
+								},
+								{
+									"en": "get in the way",
+									"es": "estorbar",
+									"ar": "يعيق",
+									"ru": "мешать"
+								}
+							]
+						}
+					},
+					{
+						"id": "example",
+						"title": "Примеры",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "burp — выходит воздух; spit up — возвращается немного молока.",
+							"pairs": [
+								{
+									"en": "I burped him after feeding.",
+									"es": "Le ayudé a eructar después de darle de comer.",
+									"ar": "ساعدته على التجشؤ بعد الرضاعة.",
+									"ru": "Я помог ему отрыгнуть воздух после кормления."
+								},
+								{
+									"en": "He spat up a little milk.",
+									"es": "Devolvió un poco de leche.",
+									"ar": "أرجع قليلا من الحليب.",
+									"ru": "Он срыгнул немного молока."
+								},
+								{
+									"en": "I wiped the milk off his chin.",
+									"es": "Le limpié la leche de la barbilla.",
+									"ar": "مسحت الحليب عن ذقنه.",
+									"ru": "Я вытер молоко с его подбородка."
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"id": "baby-play",
+				"title": "Игра",
+				"subtitle": "Игра и безопасность",
+				"lang": "en",
+				"sections": [
+					{
+						"id": "vocab",
+						"title": "Игра и безопасность",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"en": "roll over",
+									"es": "darse la vuelta",
+									"ar": "يتقلب",
+									"ru": "перевернуться"
+								},
+								{
+									"en": "fall off the bed",
+									"es": "caerse de la cama",
+									"ar": "يسقط من السرير",
+									"ru": "упасть с кровати"
+								},
+								{
+									"en": "keep an eye on him",
+									"es": "vigilarlo de cerca / estar pendiente de él",
+									"ar": "أراقبه عن كثب",
+									"ru": "присматривать за ним"
+								},
+								{
+									"en": "reach for a toy",
+									"es": "estirar la mano para coger un juguete",
+									"ar": "يمد يده نحو لعبة",
+									"ru": "тянуться к игрушке"
+								},
+								{
+									"en": "hold on to it",
+									"es": "sujetarlo / no soltarlo",
+									"ar": "يتمسك به ولا يتركه",
+									"ru": "держать и не отпускать"
+								},
+								{
+									"en": "look after the baby",
+									"es": "cuidar al bebé",
+									"ar": "يعتني بالرضيع",
+									"ru": "заботиться о малыше"
+								},
+								{
+									"en": "play with toys",
+									"es": "jugar con juguetes",
+									"ar": "يلعب بالألعاب",
+									"ru": "играть с игрушками"
+								},
+								{
+									"en": "be in a good mood",
+									"es": "estar de buen humor",
+									"ar": "يكون في مزاج جيد",
+									"ru": "быть в хорошем настроении"
+								}
+							]
+						}
+					},
+					{
+						"id": "example",
+						"title": "Примеры",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "В английском, когда ребёнок тянется к игрушке, используется reach for the toy.",
+							"pairs": [
+								{
+									"en": "He reaches for the toy.",
+									"es": "Estira la mano para coger el juguete.",
+									"ar": "يمد يده نحو اللعبة.",
+									"ru": "Он тянется к игрушке."
+								},
+								{
+									"en": "He holds on to it.",
+									"es": "La sujeta y no la suelta.",
+									"ar": "يتمسك بها ولا يتركها.",
+									"ru": "Он держит её и не отпускает."
+								},
+								{
+									"en": "He might roll over and fall off the bed.",
+									"es": "Podría darse la vuelta y caerse de la cama.",
+									"ar": "قد يتقلب ويسقط من السرير.",
+									"ru": "Он может перевернуться и упасть с кровати."
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"id": "news-2026-12-10",
+				"title": "Noticias 10/12",
+				"subtitle": "Resumen del noticiero EWTN",
+				"lang": "es",
+				"sections": [
+					{
+						"id": "paraguay",
+						"title": "El temporal en Paraguay",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"en": "A powerful storm hit Paraguay and left at least eleven people dead.",
+									"es": "Un fuerte temporal golpeó Paraguay y dejó al menos once muertos.",
+									"fr": "Une violente tempête a frappé le Paraguay et fait au moins onze morts.",
+									"ar": "ضربت عاصفة قوية باراغواي وأودت بحياة أحد عشر شخصًا على الأقل.",
+									"ru": "Сильный шторм обрушился на Парагвай и унёс жизни как минимум одиннадцати человек."
+								},
+								{
+									"en": "The government declared a state of emergency for thirty days in the capital and in five departments of the country.",
+									"es": "El gobierno declaró el estado de emergencia durante treinta días en la capital y en cinco departamentos del país.",
+									"fr": "Le gouvernement a déclaré l’état d’urgence pour trente jours dans la capitale et dans cinq départements du pays.",
+									"ar": "أعلنت الحكومة حالة الطوارئ لمدة ثلاثين يومًا في العاصمة وخمس مقاطعات من البلاد.",
+									"ru": "Правительство объявило режим чрезвычайного положения на тридцать дней в столице и в пяти департаментах страны."
+								},
+								{
+									"en": "Much of Asunción is still without electricity, and about eight hundred thousand people were left without drinking water.",
+									"es": "Gran parte de Asunción sigue sin electricidad y unas ochocientas mil personas se quedaron sin agua potable.",
+									"fr": "Une grande partie d’Asunción est toujours sans électricité et environ huit cent mille personnes se sont retrouvées sans eau potable.",
+									"ar": "لا يزال جزء كبير من أسونسيون بدون كهرباء، ونحو ثمانمئة ألف شخص فقدوا مياه الشرب.",
+									"ru": "Большая часть Асунсьона по-прежнему без электричества, и около восьмисот тысяч человек остались без питьевой воды."
+								},
+								{
+									"en": "The Church is organizing a campaign to bring food, hygiene products, and essential goods to the affected families.",
+									"es": "La Iglesia organiza una campaña para llevar alimentos, productos de higiene y artículos de primera necesidad a las familias afectadas.",
+									"fr": "L’Église organise une campagne pour apporter des aliments, des produits d’hygiène et des articles de première nécessité aux familles touchées.",
+									"ar": "تنظم الكنيسة حملة لتوصيل الغذاء ومستلزمات النظافة والاحتياجات الأساسية إلى الأسر المتضررة.",
+									"ru": "Церковь организует кампанию, чтобы доставить пострадавшим семьям продукты, средства гигиены и предметы первой необходимости."
+								}
+							]
+						}
+					},
+					{
+						"id": "gaza",
+						"title": "Lluvias de invierno en Gaza",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"en": "In Gaza, the winter rains are making the humanitarian crisis worse.",
+									"es": "En Gaza, las lluvias de invierno agravan la crisis humanitaria.",
+									"fr": "À Gaza, les pluies hivernales aggravent la crise humanitaire.",
+									"ar": "في غزة، تفاقم أمطار الشتاء الأزمة الإنسانية.",
+									"ru": "В Газе зимние дожди усугубляют гуманитарный кризис."
+								},
+								{
+									"en": "Nearly one million four hundred thousand Palestinians live in tents and makeshift shelters, exposed to the cold and the floods.",
+									"es": "Cerca de un millón cuatrocientos mil palestinos viven en tiendas de campaña y refugios improvisados, expuestos al frío y a las inundaciones.",
+									"fr": "Près d’un million quatre cent mille Palestiniens vivent sous des tentes et dans des abris de fortune, exposés au froid et aux inondations.",
+									"ar": "يعيش نحو مليون وأربعمئة ألف فلسطيني في الخيام وملاجئ مؤقتة، عرضة للبرد والفيضانات.",
+									"ru": "Почти миллион четыреста тысяч палестинцев живут в палатках и импровизированных укрытиях, без защиты от холода и наводнений."
+								},
+								{
+									"en": "Pope Leo XIV expressed his closeness to those affected and called for an urgent humanitarian response.",
+									"es": "El Papa León XIV expresó su cercanía a los afectados y pidió una respuesta humanitaria urgente.",
+									"fr": "Le pape Léon XIV a exprimé sa proximité avec les personnes touchées et a appelé à une réponse humanitaire urgente.",
+									"ar": "عبّر البابا ليون الرابع عشر عن قربه من المتضررين ودعا إلى استجابة إنسانية عاجلة.",
+									"ru": "Папа Лев XIV выразил солидарность с пострадавшими и призвал к безотлагательной гуманитарной помощи."
+								}
+							]
+						}
+					},
+					{
+						"id": "colombia",
+						"title": "Colombia y Nicaragua",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"en": "In Colombia, a drone was launched at the helicopter carrying the president.",
+									"es": "En Colombia, lanzaron un dron contra el helicóptero en el que viajaba el presidente.",
+									"fr": "En Colombie, un drone a été lancé contre l’hélicoptère dans lequel voyageait le président.",
+									"ar": "في كولومبيا، أُطلقت مسيّرة باتجاه المروحية التي كان يستقلها الرئيس.",
+									"ru": "В Колумбии в вертолёт, в котором летел президент, запустили дрон."
+								},
+								{
+									"en": "The device did not reach the aircraft, but it fell near the heliport and killed two people.",
+									"es": "El artefacto no alcanzó la aeronave, pero cayó cerca del helipuerto y causó la muerte de dos personas.",
+									"fr": "L’engin n’a pas atteint l’appareil, mais il est tombé près de l’héliport et a causé la mort de deux personnes.",
+									"ar": "لم يصل الجهاز إلى الطائرة، لكنه سقط قرب مدرج المروحيات وأدى إلى مقتل شخصين.",
+									"ru": "Устройство не попало в вертолёт, но упало рядом с вертолётной площадкой и стало причиной гибели двух человек."
+								},
+								{
+									"en": "The bishop of Pasto condemned the attack and said that nothing justifies resorting to violence.",
+									"es": "El obispo de Pasto condenó el atentado y afirmó que nada justifica recurrir a la violencia.",
+									"fr": "L’évêque de Pasto a condamné l’attentat et a affirmé que rien ne justifie le recours à la violence.",
+									"ar": "أدان أسقف باستو الهجوم وأكد أن شيئًا لا يبرر اللجوء إلى العنف.",
+									"ru": "Епископ Пасто осудил покушение и заявил, что ничто не оправдывает обращения к насилию."
+								},
+								{
+									"en": "Nicaraguan priests in exile said they feel forgotten amid the persecution of the Church in their country.",
+									"es": "Los sacerdotes nicaragüenses en el exilio aseguraron que se sienten olvidados en medio de la persecución contra la Iglesia en su país.",
+									"fr": "Les prêtres nicaraguayens en exil ont déclaré qu’ils se sentent oubliés au milieu de la persécution de l’Église dans leur pays.",
+									"ar": "قال الكهنة النيكاراغويون في المنفى إنهم يشعرون بأنهم منسيّون وسط اضطهاد الكنيسة في بلدهم.",
+									"ru": "Священники-никарагуанцы в изгнании заявили, что чувствуют себя забытыми на фоне преследования Церкви в их стране."
+								}
+							]
+						}
+					},
+					{
+						"id": "cultura",
+						"title": "Deporte, educación y cine",
+						"swipeable": true,
+						"content": {
+							"type": "parallel",
+							"pairs": [
+								{
+									"en": "The football teams Roma and Lazio visited the Pope before the Rome derby.",
+									"es": "Los equipos de fútbol Roma y Lazio visitaron al Papa antes del derbi de Roma.",
+									"fr": "Les équipes de football de la Roma et de la Lazio ont rencontré le pape avant le derby de Rome.",
+									"ar": "زار فريقا كرة القدم روما ولازيو البابا قبل ديربي روما.",
+									"ru": "Футбольные клубы «Рома» и «Лацио» навестили Папу перед римским дерби."
+								},
+								{
+									"en": "The Pontiff asked them to pass on to young people that it is possible to compete without humiliating the opponent.",
+									"es": "El Pontífice les pidió transmitir a los jóvenes que se puede competir sin humillar al rival.",
+									"fr": "Le Souverain pontife leur a demandé de transmettre aux jeunes que l’on peut rivaliser sans humilier l’adversaire.",
+									"ar": "طلب منهم البابا أن ينقلوا إلى الشباب أنه يمكن المنافسة دون إهانة الخصم.",
+									"ru": "Понтифик попросил их донести до молодёжи, что можно соперничать, не унижая противника."
+								},
+								{
+									"en": "In Uruguay, the money left over from the Pope’s visit will go toward scholarships for Catholic schools.",
+									"es": "En Uruguay, el dinero sobrante de la visita del Papa se destinará a becas para colegios católicos.",
+									"fr": "En Uruguay, l’argent restant de la visite du pape sera destiné à des bourses pour les écoles catholiques.",
+									"ar": "في أوروغواي، ستخصص الأموال المتبقية من زيارة البابا لمنح دراسية في المدارس الكاثوليكية.",
+									"ru": "В Уругвае деньги, оставшиеся от визита Папы, пойдут на стипендии для католических школ."
+								},
+								{
+									"en": "The series The Chosen filmed its sixth season in Matera, a city in southern Italy.",
+									"es": "La serie The Chosen rodó su sexta temporada en Matera, una ciudad del sur de Italia.",
+									"fr": "La série The Chosen a tourné sa sixième saison à Matera, une ville du sud de l’Italie.",
+									"ar": "صوّر مسلسل The Chosen موسمه السادس في ماتيرا، مدينة في جنوب إيطاليا.",
+									"ru": "Сериал The Chosen снял свой шестой сезон в Матере, городе на юге Италии."
+								},
+								{
+									"en": "Its stone streets served as the setting for recreating first-century Jerusalem.",
+									"es": "Sus calles de piedra sirvieron de escenario para representar la Jerusalén del siglo primero.",
+									"fr": "Ses rues de pierre ont servi de décor pour recréer la Jérusalem du premier siècle.",
+									"ar": "شكّلت شوارعها الحجرية مسرحًا لتجسيد القدس في القرن الأول.",
+									"ru": "Его мощёные улицы послужили декорацией для воссоздания Иерусалима первого века."
+								}
+							]
+						}
+					},
+					{
+						"id": "vocab",
+						"title": "Vocabulario de noticias",
+						"swipeable": false,
+						"content": {
+							"type": "vocab",
+							"words": [
+								{
+									"en": "the storm",
+									"es": "el temporal",
+									"fr": "la tempête",
+									"ar": "العاصفة",
+									"ru": "шторм, непогода"
+								},
+								{
+									"en": "the state of emergency",
+									"es": "el estado de emergencia",
+									"fr": "l’état d’urgence",
+									"ar": "حالة الطوارئ",
+									"ru": "режим чрезвычайного положения"
+								},
+								{
+									"en": "those affected",
+									"es": "los afectados",
+									"fr": "les sinistrés",
+									"ar": "المتضررون",
+									"ru": "пострадавшие"
+								},
+								{
+									"en": "drinking water",
+									"es": "el agua potable",
+									"fr": "l’eau potable",
+									"ar": "مياه الشرب",
+									"ru": "питьевая вода"
+								},
+								{
+									"en": "the flood",
+									"es": "la inundación",
+									"fr": "l’inondation",
+									"ar": "الفيضان",
+									"ru": "наводнение"
+								},
+								{
+									"en": "the tent",
+									"es": "la tienda de campaña",
+									"fr": "la tente",
+									"ar": "الخيمة",
+									"ru": "палатка"
+								},
+								{
+									"en": "the shelter",
+									"es": "el refugio",
+									"fr": "l’abri",
+									"ar": "المأوى",
+									"ru": "укрытие"
+								},
+								{
+									"en": "humanitarian aid",
+									"es": "la ayuda humanitaria",
+									"fr": "l’aide humanitaire",
+									"ar": "المساعدة الإنسانية",
+									"ru": "гуманитарная помощь"
+								},
+								{
+									"en": "essential goods",
+									"es": "los artículos de primera necesidad",
+									"fr": "les articles de première nécessité",
+									"ar": "المستلزمات الأساسية",
+									"ru": "предметы первой необходимости"
+								},
+								{
+									"en": "the attack",
+									"es": "el atentado",
+									"fr": "l’attentat",
+									"ar": "الهجوم",
+									"ru": "покушение, теракт"
+								},
+								{
+									"en": "the bishop",
+									"es": "el obispo",
+									"fr": "l’évêque",
+									"ar": "الأسقف",
+									"ru": "епископ"
+								},
+								{
+									"en": "the exile",
+									"es": "el exilio",
+									"fr": "l’exil",
+									"ar": "المنفى",
+									"ru": "изгнание"
+								},
+								{
+									"en": "the persecution",
+									"es": "la persecución",
+									"fr": "la persécution",
+									"ar": "الاضطهاد",
+									"ru": "преследование"
+								},
+								{
+									"en": "the prison",
+									"es": "la cárcel",
+									"fr": "la prison",
+									"ar": "السجن",
+									"ru": "тюрьма"
+								},
+								{
+									"en": "the death penalty",
+									"es": "la pena de muerte",
+									"fr": "la peine de mort",
+									"ar": "عقوبة الإعدام",
+									"ru": "смертная казнь"
+								},
+								{
+									"en": "the scholarship",
+									"es": "la beca",
+									"fr": "la bourse",
+									"ar": "المنحة",
+									"ru": "стипендия"
+								},
+								{
+									"en": "the faith",
+									"es": "la fe",
+									"fr": "la foi",
+									"ar": "الإيمان",
+									"ru": "вера"
+								},
+								{
+									"en": "the filming",
+									"es": "el rodaje",
+									"fr": "le tournage",
+									"ar": "التصوير",
+									"ru": "съёмки"
+								}
+							]
+						}
+					},
+					{
+						"id": "notas",
+						"title": "Expresiones útiles",
+						"swipeable": false,
+						"content": {
+							"type": "grammar",
+							"explanation": "según + источник — «по данным кого-либо»;\nquedar sin — «остаться без»;\nnada justifica — «ничто не оправдывает».",
+							"pairs": [
+								{
+									"en": "According to the firefighters, there are at least eleven dead.",
+									"es": "Según los bomberos, hay al menos once muertos.",
+									"fr": "Selon les pompiers, il y a au moins onze morts.",
+									"ar": "حسب رجال الإطفاء، هناك أحد عشر قتيلًا على الأقل.",
+									"ru": "По данным пожарных, погибло не менее одиннадцати человек."
+								},
+								{
+									"en": "Much of the capital was left without electricity.",
+									"es": "Gran parte de la capital quedó sin electricidad.",
+									"fr": "Une grande partie de la capitale est restée sans électricité.",
+									"ar": "بقي جزء كبير من العاصمة بدون كهرباء.",
+									"ru": "Большая часть столицы осталась без электричества."
+								},
+								{
+									"en": "Nothing justifies resorting to violence.",
+									"es": "Nada justifica recurrir a la violencia.",
+									"fr": "Rien ne justifie le recours à la violence.",
+									"ar": "لا شيء يبرر اللجوء إلى العنف.",
+									"ru": "Ничто не оправдывает обращения к насилию."
+								}
+							]
+						}
+					}
+				]
+			}
+		]
+	}
+]
