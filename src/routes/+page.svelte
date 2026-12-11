@@ -1,11 +1,14 @@
 <script lang="ts">
-	import { lessons } from '$lib/data';
+	import { books } from '$lib/data';
 	import type { Language } from '$lib/types';
 
+	let bookIndex = $state(0);
 	let lessonIndex = $state(0);
 	let currentIndex = $state(0);
 	let lang = $state<Language>('es');
 
+	let book = $derived(books[bookIndex]);
+	let lessons = $derived(book.lessons);
 	let lesson = $derived(lessons[lessonIndex]);
 	let sections = $derived(lesson.sections);
 	let total = $derived(sections.length);
@@ -155,6 +158,14 @@
 	function prevSection() { if (currentIndex > 0) currentIndex--; }
 	function nextSection() { if (currentIndex < total - 1) currentIndex++; }
 
+	function selectBook(i: number) {
+		bookIndex = i;
+		lessonIndex = 0;
+		currentIndex = 0;
+		lang = 'es';
+		stopSpeaking();
+	}
+
 	function selectLesson(i: number) {
 		lessonIndex = i;
 		currentIndex = 0;
@@ -204,6 +215,15 @@
 	</div>
 
 	<header>
+		<div class="book-switch">
+			{#each books as b, i (b.id)}
+				<button
+					class="book-tab"
+					class:active={i === bookIndex}
+					onclick={() => selectBook(i)}
+				>{b.title}</button>
+			{/each}
+		</div>
 		<div class="top-row">
 			<div class="lesson-tabs">
 				{#each lessons as l, i (l.id)}
@@ -354,18 +374,51 @@
 		background: #0f0f22;
 	}
 
+	.book-switch {
+		display: flex;
+		gap: 1.1rem;
+		margin-bottom: 0.5rem;
+		overflow-x: auto;
+		scrollbar-width: none;
+	}
+	.book-switch::-webkit-scrollbar { display: none; }
+
+	.book-tab {
+		background: none;
+		border: none;
+		border-bottom: 2px solid transparent;
+		color: #556;
+		font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+		font-size: 0.95rem;
+		font-weight: 700;
+		padding: 0.15rem 0;
+		white-space: nowrap;
+		cursor: pointer;
+		transition: color 0.2s, border-color 0.2s;
+	}
+	.book-tab.active {
+		color: #e8e8f0;
+		border-bottom-color: #5b7cf7;
+	}
+
 	.top-row {
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
+		gap: 0.5rem;
 	}
 
 	.lesson-tabs {
 		display: flex;
 		gap: 0.4rem;
+		min-width: 0;
+		overflow-x: auto;
+		scrollbar-width: none;
 	}
+	.lesson-tabs::-webkit-scrollbar { display: none; }
 
 	.lesson-tab {
+		flex-shrink: 0;
 		background: transparent;
 		border: 1.5px solid #2a2a4a;
 		color: #556;
@@ -374,6 +427,7 @@
 		font-weight: 600;
 		padding: 0.35rem 0.75rem;
 		border-radius: 20px;
+		white-space: nowrap;
 		cursor: pointer;
 		transition: all 0.25s ease;
 	}
@@ -385,6 +439,7 @@
 	}
 
 	.lang-pill {
+		flex-shrink: 0;
 		display: flex;
 		align-items: center;
 		gap: 0.4rem;

@@ -18,3 +18,9 @@ export interface Lesson {
 	subtitle: string;
 	sections: Section[];
 }
+
+export interface Book {
+	id: string;
+	title: string;
+	lessons: Lesson[];
+}
